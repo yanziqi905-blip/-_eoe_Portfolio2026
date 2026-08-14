@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><title>Velotric Discover 2 Diagnostics</title>  <script type="module" crossorigin src="./assets/index-DvTnIc4V.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BK_J7MeY.css">
+</head><body>
+<div id="app"><aside class="sidebar"><div class="brand"><img src="./brandLOGO.svg" alt="Velotric"/><span>VELOTRIC</span></div><nav class="side-nav"><button class="nav-item is-active"><b></b><span class="icon">ⓘ</span><span>BIKE INFO</span></button><button class="nav-item"><b></b><span class="icon">⚙</span><span>SYSTEM</span></button></nav><button class="sign-out">⇥&nbsp;&nbsp;Sign Out</button></aside>
+<main class="workspace"><header class="topbar"><div><h1>Bike Information</h1><p>Overview of your bike's specifications and stats</p></div></header><nav class="tabs"><button>Specs</button><button>Diagnostics</button><button>Test</button><button class="is-active">Reports</button><button>Advanced</button><button id="viewToggle" class="view-toggle">⇄&nbsp;&nbsp;Table View</button></nav>
+<section id="visualView" class="visual-view"><header class="live-header"><div><i></i><strong>Live diagnostic view</strong><span>Updated just now</span></div><div class="legend"><b class="normal"></b>Passed <b class="warning"></b>Monitor <b class="fault"></b>Failed</div></header><div class="visual-body"><section class="viewer-panel"><div id="viewer"></div><div id="loading" class="loading"><i></i><strong>Loading bike model</strong><span id="loadingText">Preparing geometry…</span></div><div class="grid-label"><span>SCAN STATUS</span><strong>2 Issues Detected</strong></div><div class="view-actions"><button id="resetView">Reset view</button><span>Drag to rotate · Scroll to zoom</span></div><svg id="calloutLines" class="callout-lines" aria-hidden="true"></svg><div id="focusCallout" class="callout" hidden><span id="calloutType"></span><strong id="calloutTitle"></strong><small id="calloutCode"></small></div></section><aside id="visualSidebar" class="visual-sidebar"><section class="health-block"><div><span>EBIKE HEALTH</span><strong>Attention Required</strong><div class="filters"><button data-filter="all" class="active">All</button><button data-filter="fault">Failed</button><button data-filter="warning">Monitor</button></div></div><div class="score"><span>82</span><small>%</small></div></section><div id="componentList" class="component-list"></div><section id="selectedDetail" class="selected-detail" hidden><span>SELECTED COMPONENT</span><h2 id="detailTitle"></h2><p id="detailSymptom"></p><ol id="detailSteps"></ol><div class="detail-footer"><div><span>CODE</span><strong id="detailCode"></strong></div><div><span>PRIORITY</span><strong id="detailPriority"></strong></div></div></section></aside></div></section>
+<section id="tableView" class="table-view report-table-view" hidden>
+  <header class="report-summary">
+    <div class="report-bike"><strong>Tempo</strong><span>Frame Number: 2512020001-T</span></div>
+    <div class="report-meta"><span class="summary-badge monitor">1 Monitor</span><span class="summary-badge failed">2 Failed</span><span>Last Tested: Jan 7, 2025 at 5:06 PM</span></div>
+  </header>
+  <div class="report-columns"><span>Test Component</span><span>Binding Information</span><span>Test Item</span><span>Status</span></div>
+  <div class="report-groups">
+    <section class="report-group battery-group">
+      <div class="group-name">Battery</div>
+      <div class="binding-info"><div><span>MPG Date:</span><b>2024/11/08</b></div><div><span>SN:</span><b>VS01MT36IM01AKV01BC230001</b></div><div><span>Software Version:</span><b>SWVC-FM-T01-0-V001</b></div><div><span>Hardware Version:</span><b>HWVC-FM-000-0-V002</b></div></div>
+      <div class="test-items">
+        <div><strong>Health Status</strong><em class="status-pill pass">Normal</em></div>
+        <div><strong>Battery Voltage</strong><em class="status-pill pass">Pass</em></div>
+        <div><strong>Cycle Count</strong><span>4</span></div>
+        <div><strong>Water Ingress Status</strong><em class="status-pill pass">Dry</em></div>
+        <div class="monitor-row"><strong>Battery Temperature Sensor 1</strong><em class="status-pill monitor">Monitor · EA3</em></div>
+        <div><strong>Battery Temperature Sensor 2</strong><em class="status-pill pass">Pass</em></div>
+      </div>
+    </section>
+    <section class="report-group lights-group">
+      <div class="group-name">Front &amp; rear light</div>
+      <div class="binding-info"><div><span>MPG Date:</span><b>2024/11/08</b></div><div><span>SN:</span><b>VS01LT36IM01AKV01BC230001</b></div></div>
+      <div class="test-items">
+        <div class="failed-row"><strong>Front Light Open Circuit</strong><em class="status-pill failed">Fail · E75</em></div>
+        <div class="failed-row"><strong>Rear Light Circuit Status</strong><em class="status-pill failed">Fail · E75</em></div>
+      </div>
+    </section>
+    <section class="report-group controller-group">
+      <div class="group-name">Controller</div>
+      <div class="binding-info"><div><span>MPG Date:</span><b>2024/11/08</b></div><div><span>SN:</span><b>VS01CT36IM01AKV01BC230001</b></div></div>
+      <div class="test-items"><div><strong>Motor Control Power Supply</strong><em class="status-pill pass">Pass</em></div><div><strong>Controller 5V Supply</strong><em class="status-pill pass">Pass</em></div></div>
+    </section>
+  </div>
+</section>
+</main></div></body></html>
